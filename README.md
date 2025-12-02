@@ -85,5 +85,5 @@ Combo offers and add-ons can help increase overall basket size.
 ## 👤 Author
 
 **Ganesh Gupta**  
-🔗 *LinkedIn Profile* (https://www.linkedin.com/in/ganeshgupta2005/)
+🔗[LinkedIn Profile](https://www.linkedin.com/in/ganeshgupta2005/)
 
